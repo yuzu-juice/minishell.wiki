@@ -40,5 +40,4 @@ Epic は、以下のように分類します。
 - sub-issue は、割り当てられたタスクをさらに分割して管理したい時に使います
 - sub-issue は、作成必須ではありません
 - sub-issue に対して、Epic や Status の設定は不要です
-- sub-issue の完了は、sub-issue 自体の close を持って完了とします
 - sub-issue は、GitHub Projects の一覧に表示されないように設定しています

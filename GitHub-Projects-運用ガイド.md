@@ -16,7 +16,6 @@
 
 - Pull request を作成します
 - Kanban 上で、タスクを Reviewing に移動させます
-- Discord でレビュワーをメンションし、レビューをお願いします
 - レビューが完了した場合、Pull request作成者が責任を持ってマージを行います
 
 ## Epic

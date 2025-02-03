@@ -1,1 +1,0 @@
-minishell 頑張ろう！

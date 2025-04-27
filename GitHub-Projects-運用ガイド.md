@@ -33,6 +33,7 @@ Epic は、以下のように分類します。
 | Signal handlers       | Ctrl-D や Ctrl-C への対応などシグナルハンドラ実装のタスク群 |
 | Quotes                | シングルクオート、ダブルクオートに対応する実装のタスク群    |
 | Environment variables | 環境変数に関係する実装のタスク群                            |
+| Bugs                  | なおすべきバグ                                         |
 | Others                | CI の設定や GitHub の設定など実装とは関係ないタスク群       |
 
 ## sub-issue
